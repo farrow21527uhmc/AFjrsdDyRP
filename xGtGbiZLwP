@@ -1,0 +1,14 @@
+import random
+
+# Generate a random number between 1 and 10
+random_number = random.randint(1, 10)
+
+# Generate a random list of 5 numbers
+random_list = [random.randint(1, 100) for _ in range(5)]
+
+# Shuffle the list
+random.shuffle(random_list)
+
+# Print the random number and list
+print("Random number:", random_number)
+print("Random list:", random_list)
